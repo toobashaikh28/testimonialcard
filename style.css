@@ -1,0 +1,45 @@
+body{
+    background-color: white;
+}
+
+p{
+    font-family: Sora, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: rgb(113, 113, 122);
+}
+
+.heading{
+    font-family: Sora, sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: rgb(255, 255, 255);
+}
+
+.card{
+    background-color: black;
+    width: 30%;
+    margin: 100px auto;
+    padding: 38px;
+    text-align: center;
+    position: relative;
+}
+
+.comma{
+    position: absolute;
+    width: 30px;
+    font-size: 50px;
+    color: white;
+}
+
+.one{
+    left: 5px;
+    top: 5px;
+}
+
+.two{
+    right: 5px;
+    bottom: 5px;
+}
